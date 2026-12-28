@@ -1,14 +1,14 @@
-// DADOS DO DASHBOARD — gerado automaticamente em 21/12/2026
+// DADOS DO DASHBOARD — gerado automaticamente em 28/12/2026
 // followers e posts: via API Instagram (update.js)
 // reach, impressions, engagement, posts_week, stories_week, reels_week:
 //   inserir manualmente via Meta Business Suite
 
 const DATA = {
   meta: {
-    lastUpdated : "21/12/2026",
-    nextUpdate  : "28/12/2026",
-    week        : 52,
-    period      : "21/12 – 27/12/2026"
+    lastUpdated : "28/12/2026",
+    nextUpdate  : "04/01/2026",
+    week        : 53,
+    period      : "28/12 – 03/01/2026"
   },
 
   instagram: [
@@ -18,8 +18,8 @@ const DATA = {
       username : "@katz.life.style",
       url      : "https://instagram.com/katz.life.style",
       color    : "#C9A96E",
-      followers: 48387,
-      posts    : 1342,
+      followers: 48420,
+      posts    : 1346,
       new_followers : null,
       reach         : null,
       impressions   : null,
@@ -42,8 +42,8 @@ const DATA = {
       username : "@hauzconstrucoes",
       url      : "https://instagram.com/hauzconstrucoes",
       color    : "#2E86AB",
-      followers: 16475,
-      posts    : 627,
+      followers: 16474,
+      posts    : 628,
       new_followers : null,
       reach         : null,
       impressions   : null,
@@ -66,7 +66,7 @@ const DATA = {
       username : "@restaurantemarianilza",
       url      : "https://instagram.com/restaurantemarianilza",
       color    : "#E07A5F",
-      followers: 10243,
+      followers: 10270,
       posts    : 320,
       new_followers : null,
       reach         : null,
@@ -90,7 +90,7 @@ const DATA = {
       username : "@pierjoaodetiba",
       url      : "https://instagram.com/pierjoaodetiba",
       color    : "#9B5DE5",
-      followers: 8278,
+      followers: 8300,
       posts    : 307,
       new_followers : null,
       reach         : null,
@@ -114,8 +114,8 @@ const DATA = {
       username : "@bahiakatz",
       url      : "https://instagram.com/bahiakatz",
       color    : "#00B4D8",
-      followers: 5951,
-      posts    : 888,
+      followers: 5953,
+      posts    : 890,
       new_followers : null,
       reach         : null,
       impressions   : null,
@@ -542,6 +542,18 @@ const DATA = {
               "marianilza": 10243,
               "pierjoao": 8278,
               "bahiakatz": 5951,
+              "casaararipe": 60
+          }
+      },
+      {
+          "date": "28/12/2026",
+          "week": 53,
+          "followers": {
+              "katz": 48420,
+              "hauz": 16474,
+              "marianilza": 10270,
+              "pierjoao": 8300,
+              "bahiakatz": 5953,
               "casaararipe": 60
           }
       }
